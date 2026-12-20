@@ -174,7 +174,7 @@ Zákaz je formulovaný široko – zahŕňa nielen samotné speňaženie zálohu
 
 Sankcia neúčinnosti sa odlišuje od sankcie neplatnosti, ktorú pre speňaženie používa § 7. Neúčinný úkon nevyvoláva zamýšľané právne následky voči zálohcovi a ďalším dotknutým osobám; z hľadiska praxe to znamená, že lehoty a procesné kroky, ktoré by od takého úkonu inak plynuli, nezačnú plynúť a záložný veriteľ musí po skončení moratória postupovať odznova. Samotné záložné právo, jeho poradie ani zabezpečená pohľadávka nie sú dotknuté.
 
-Moratórium chránilo záložcov (často podnikateľov a spotrebiteľov s hypotékami) pred stratou majetku v čase, keď boli trhy a dražby narušené a dosiahnuteľná cena by bola neprimerane nízka. Pre obdobie rokov 2020 a 2021 zákon samostatné moratórium na výkon záložného práva v podobe § 6 už neopakuje – § 10 preberá len obmedzenia podľa § 7.
+Moratórium chránilo záložcov (často podnikateľov a spotrebiteľov s hypotékami) pred stratou majetku v čase, keď boli trhy a dražby narušené a dosiahnuteľná cena by bola neprimerane nízka. Pre neskoršie obdobie do 28. februára 2021 zákon samostatné moratórium na výkon záložného práva v podobe § 6 už neopakuje – § 10 preberá len obmedzenia podľa § 7.
 
 Príklad: Banka ako záložný veriteľ doručí 20. apríla 2020 záložcovi oznámenie o začatí výkonu záložného práva k rodinnému domu. Oznámenie je neúčinné; ak chce banka zálohu speňažiť, musí po 31. máji 2020 urobiť nové oznámenie a od neho počítať všetky ďalšie lehoty.
 
