@@ -36,7 +36,7 @@ Konsolidované znenie na Slov-Lexe obsahuje okrem poznámok [1] a [2] k § 3 aj 
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené hashom SHA-256; nie je skracované ani upravované. Výklad je vecný, vychádza zo samotného textu zákona, poznámok pod čiarou a systematických väzieb medzi ustanoveniami a vznikol bez komerčných právnych databáz. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex a overené hashom SHA-256; nie je skracované ani upravované. Výklad je vecný, vychádza zo samotného textu zákona, poznámok pod čiarou a systematických väzieb medzi ustanoveniami a vznikol bez komerčných právnych databáz. **Výber judikatúry z miestnych zdrojov je uvedený pri jednotlivých ustanoveniach a v priečinku [judikatura/](judikatura/README.md)** komentára. Príklady sú fiktívne.
 
 ## Licencia
 
