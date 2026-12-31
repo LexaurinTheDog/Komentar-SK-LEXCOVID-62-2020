@@ -30,6 +30,12 @@ Príklad: Trojročná premlčacia lehota na zaplatenie kúpnej ceny by bola uply
 - *NS SR* [2Obdo/30/2024](https://obcan.justice.sk/content/public/item/0a2e0d21-cdef-4b3c-b21a-f53211c6cb08) — 29. 7. 2025, uznesenie · [karta rozhodnutia](judikatura/NS-SR-2Obdo-30-2024.md)
   > „K samotnej dôvodnosti podaného dovolania dovolací súd uvádza, že vyriešenie v dovolacom konaní dovolateľom nastolenej právnej otázky súdmi nižších inštancií spôsobom, kedy nezohľadnili spočívanie premlčacej doby v období od 27. marca 2020 do 30. apríla 2020 podľa § 1 písm. a) zákona č. 62/2020 Z. z. a v období od 19. januára 2021 do 28. februára 2021 podľa § 8 písm. a) zákona č. 62/2020 Z. z. a trvali na tom, že posledným dňom premlčacej doby bol prvý deň po opätovnom začatí plynutia premlčacej doby po odpadnutí zákonnej prekážky jej plynutia (1. marec 2021), považuje rovnako ako ustálená judikatúra dovolacieho súdu za nesprávne právne posúdenie veci a preto uzatvára, že dovolanie žalobcu je nielen prípustné, ale aj dôvodné.“
 
+<a name="jud-sk-44f21bb3"></a>
+
+**Kedy uplynula lehota na podanie ústavnej sťažnosti?** Ústavný súd odlíšil hmotnoprávne lehoty podľa § 1 písm. a) od procesnej lehoty na podanie ústavnej sťažnosti. Na tú sa pravidlo o neplynutí lehoty vzťahovalo cez § 2 ods. 1. K 27. marcu 2020 zostávali štyri dni. Lehota začala znova plynúť 1. mája a uplynula 4. mája 2020. Sťažnosť odovzdaná v ten deň na poštovú prepravu bola včasná. Súd ju odmietol pre zjavnú neopodstatnenosť.
+
+*ÚS SR, uznesenie [II. ÚS 328/2020](https://www.ustavnysud.sk/docDownload/44f21bb3-5645-4246-beab-62ba6cfd28d3) z 7. 7. 2020, ECLI:SK:USSR:2020:2.US.328.2020.1, výrok a body 34 až 38.* · [Karta rozhodnutia](judikatura/US-SR-II-US-328-2020.md)
+
 ### § 2
 
 **Znenie predpisu:**
@@ -269,7 +275,7 @@ Príklad: Rozsudok bol žalovanému doručený v januári 2021, krátko pred ú�
 
 **Judikatúra (z miestnych zdrojov):**
 
-- *NS SR* [7Cdo/319/2021](https://obcan.justice.sk/content/public/item/dc12416e-8d7c-49d9-a1e3-5e78a47ca12e) — 30. 11. 2021, rozsudok · [karta rozhodnutia](judikatura/NS-SR-7Cdo-319-2021.md)
+- *NS SR* [7Cdo/319/2021](https://obcan.justice.sk/content/public/item/dc12416e-8d7c-49d9-a1e3-5e78a47ca12e) — 30. 11. 2021, uznesenie · [karta rozhodnutia](judikatura/NS-SR-7Cdo-319-2021.md)
   > „Lehota na podanie dovolania je lehotou ustanovenou zákonom na vykonanie procesného úkonu, v konaní pred súdom, na ktorú sa vzťahuje § 9 ods. 1 zák. č. 62/2020 Z.z., podľa ktorého na túto lehotu platí § 8 písm. a) zák. č. 62/2020 Z.z.“
   >
   > „V zmysle § 8 a § 9 zák. č. 62/2020 Z.z. lehota na podanie dovolania žalobcom teda neplynula (spočívala) v období od 19.01.2021 do 28.02.2021, vrátane, pričom od 01. marca 2021 dobehol jej zvyšok.“

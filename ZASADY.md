@@ -8,7 +8,7 @@ Obsahovým zdrojom sú doslovné pasáže z odôvodnení rozhodnutí uložených
 
 **Oficiálne znenie komentovaného predpisu:** [62/2020 Z. z.](https://www.slov-lex.sk/pravne-predpisy/SK/ZZ/2020/62/)
 
-Vyťažených bolo 10 judikatúrnych téz z 9 miestnych rozhodnutí.
+Vyťažených bolo 11 judikatúrnych téz z 10 miestnych rozhodnutí.
 
 ## Prehľad podľa ustanovení
 
@@ -18,6 +18,10 @@ Vyťažených bolo 10 judikatúrnych téz z 9 miestnych rozhodnutí.
   > „Na základe uvedeného odpovedá veľký senát najvyššieho súdu na dovolateľom nastolenú právnu otázku, pre ktorú mu bola vec postúpená na prejednanie a rozhodnutie tak, že premlčacia doba pohľadávky v súkromnoprávnom vzťahu v období odo dňa účinnosti zákona č. 62/2020 Z. z., t. j. od 27. marca 2020 do 30. apríla 2020 spočíva, resp. neplynie bez ohľadu na to, či uplynutie tejto lehoty v rozhodnom období skončí.“
 - *NS SR* [2Obdo/30/2024](judikatura/NS-SR-2Obdo-30-2024.md) ([plný text](https://obcan.justice.sk/content/public/item/0a2e0d21-cdef-4b3c-b21a-f53211c6cb08)) — 29. 7. 2025, uznesenie, citovaná pasáž
   > „K samotnej dôvodnosti podaného dovolania dovolací súd uvádza, že vyriešenie v dovolacom konaní dovolateľom nastolenej právnej otázky súdmi nižších inštancií spôsobom, kedy nezohľadnili spočívanie premlčacej doby v období od 27. marca 2020 do 30. apríla 2020 podľa § 1 písm. a) zákona č. 62/2020 Z. z. a v období od 19. januára 2021 do 28. februára 2021 podľa § 8 písm. a) zákona č. 62/2020 Z. z. a trvali na tom, že posledným dňom premlčacej doby bol prvý deň po opätovnom začatí plynutia premlčacej doby po odpadnutí zákonnej prekážky jej plynutia (1. marec 2021), považuje rovnako ako ustálená judikatúra dovolacieho súdu za nesprávne právne posúdenie veci a preto uzatvára, že dovolanie žalobcu je nielen prípustné, ale aj dôvodné.“
+
+- *ÚS SR* [II. ÚS 328/2020](judikatura/US-SR-II-US-328-2020.md) ([odkaz na rozhodnutie](https://www.ustavnysud.sk/docDownload/44f21bb3-5645-4246-beab-62ba6cfd28d3))
+
+  > „Možno konštatovať, že ustanovenie § 1 písm. a) zákona č. 62/2020 Z. z. upravuje výslovne premlčacie a prekluzívne (teda hmotnoprávne) lehoty. Nemôžu byť pochybnosti o tom, že dvojmesačná lehota na podanie ústavnej sťažnosti podľa ustanovenia § 124 zákona o ústavnom súde je klasickou procesnoprávnou lehotou. Vzhľadom na to ustanovenie § 1 písm. a) zákona č. 62/2020 Z. z. sa bez ďalšieho (samo osebe) na procesné lehoty nevzťahuje.“
 
 ### [§ 2](01-cl-i-mimoriadne-opatrenia.md)
 
@@ -46,7 +50,7 @@ Vyťažených bolo 10 judikatúrnych téz z 9 miestnych rozhodnutí.
 
 ### [§ 9](01-cl-i-mimoriadne-opatrenia.md)
 
-- *NS SR* [7Cdo/319/2021](judikatura/NS-SR-7Cdo-319-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/dc12416e-8d7c-49d9-a1e3-5e78a47ca12e)) — 30. 11. 2021, rozsudok, citovaná pasáž
+- *NS SR* [7Cdo/319/2021](judikatura/NS-SR-7Cdo-319-2021.md) ([plný text](https://obcan.justice.sk/content/public/item/dc12416e-8d7c-49d9-a1e3-5e78a47ca12e)) — 30. 11. 2021, uznesenie, citovaná pasáž
   > „Lehota na podanie dovolania je lehotou ustanovenou zákonom na vykonanie procesného úkonu, v konaní pred súdom, na ktorú sa vzťahuje § 9 ods. 1 zák. č. 62/2020 Z.z., podľa ktorého na túto lehotu platí § 8 písm. a) zák. č. 62/2020 Z.z.“
   >
   > „V zmysle § 8 a § 9 zák. č. 62/2020 Z.z. lehota na podanie dovolania žalobcom teda neplynula (spočívala) v období od 19.01.2021 do 28.02.2021, vrátane, pričom od 01. marca 2021 dobehol jej zvyšok.“
